@@ -1,0 +1,536 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 30px;
+}
+
+.head-bar-logo img {
+    height: 100%;
+}
+
+.head-bar-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    height: auto;
+}
+
+.head-bar-right .money {
+    font-weight: 700;
+    opacity: 0.4;
+    font-size: 16px;
+}
+
+.head-bar-right .flag {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.divider {
+    width: 2px;
+    height: 30px;
+    background-color: black;
+    opacity: 0.4;
+}
+
+.personal-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.main-content {
+    background-color: rgb(255, 243, 243);
+    padding: 50px 90px;
+}
+
+.main-content .breadcrumb {
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.main-content .breadcrumb span {
+    opacity: 0.5;
+}
+
+.tour-details {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+}
+
+.payment-section .payment-tittle {
+    font-weight: bold;
+    max-width: 500px;
+    font-size: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(196, 194, 194, 0.751);
+}
+
+.payment-section h3 {
+    margin: 30px 0;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.date-bar {
+    background-color: rgba(196, 194, 194, 0.148);
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.date-bar p {
+    font-weight: bold;
+}
+
+.date-bar span {
+    opacity: 0.5;
+}
+
+.order-1 {
+    order: 1;
+}
+
+.order-2 {
+    order: 2;
+}
+
+.hotel-info {
+    order: 3;
+}
+
+.traveller-bar {
+    background-color: rgba(196, 194, 194, 0.148);
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+.traveller-bar p {
+    font-weight: bold;
+}
+
+.traveller-bar span {
+    opacity: 0.5;
+}
+
+.icon-underlined {
+    color: #b1b5c3;
+    font-size: 16px;
+    padding-bottom: 2px;
+    border-bottom: 2px solid #b1b5c3;
+    line-height: 1;
+    display: inline-block;
+}
+
+.payment-card {
+    margin-top: 20px;
+    margin-left: -26px;
+}
+
+.underline-payment {
+    max-width: 500px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(196, 194, 194, 0.751);
+}
+
+.card-example {
+    margin-top: 20px;
+}
+
+.card-form {
+    margin-top: 20px;
+}
+
+.card-form p {
+    font-size: 16px;
+}
+
+.number-box {
+    background-color: rgba(196, 194, 194, 0.148);
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid blue;
+    margin-top: 15px;
+}
+
+.check-mark {
+    color: blue;
+}
+
+.expiry {
+    display: flex;
+    max-width: 500px;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.expiry .expiry-form {
+    flex: 1;
+}
+
+.expiry .cvc-form {
+    flex: 1;
+}
+
+.expiry-box {
+    background-color: rgba(196, 194, 194, 0.148);
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.cvc-box {
+    background-color: rgba(196, 194, 194, 0.148);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.check-box {
+    margin-top: 15px;
+}
+
+.check-box input {
+    padding: 5px;
+}
+
+.box-confirm {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 30px;
+}
+
+.hotel-info {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 5px grey;
+    padding: 30px;
+}
+
+.hotel-info h3 {
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.star-icon {
+    color: rgba(230, 230, 42, 0.771);
+    font-size: 14px;
+}
+
+.hotel-info p {
+    margin: 20px 0;
+}
+
+.hotel-info p span {
+    opacity: 0.5;
+}
+
+.hotel-info img {
+    border-radius: 10px;
+}
+
+.room-info {
+    margin: 10px 0;
+    opacity: 0.5;
+}
+
+.check-in-out {
+    display: flex;
+    gap: 10px;
+}
+
+.check-in-out .check-in {
+    flex: 1;
+}
+
+.check-in-out .check-out {
+    flex: 1;
+}
+
+.check-in {
+    border-right: 1px solid rgba(196, 194, 194, 0.751);
+}
+
+.guest {
+    margin: 20px 0;
+}
+
+.book-details {
+    margin: 20px 0;
+}
+
+.book-details h3 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.nights,
+.fee,
+.s-fee {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.nights span {
+    font-weight: bold;
+}
+
+.fee span {
+    font-weight: bold;
+}
+
+.s-fee span {
+    font-weight: bold;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    padding: 0 10px;
+    background-color: rgb(255, 243, 243);
+    border-radius: 10px;
+}
+
+.report {
+    display: flex;
+    justify-content: center;
+    opacity: 0.5;
+}
+
+.sub-bar {
+    background-image: url(resource/bg.png);
+    width: 100%;
+    min-height: 190px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    padding: 20px 50px 10px;
+    color: white;
+    margin-top: 30px;
+}
+
+.sub-bar h2 {
+    font-size: 40px;
+    padding: 10px 0;
+}
+
+.bar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.sub-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    width: 400px;
+    height: 60px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.sub-box p {
+    color: black;
+    opacity: 0.5;
+    margin-left: 10px;
+}
+
+.sub-box .sub-button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: darkslategrey;
+    color: white;
+}
+
+footer {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 80px;
+    padding: 30px 50px;
+}
+
+.foot-logo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foot-logo img {
+    width: fit-content;
+}
+
+.foot-logo p {
+    opacity: 0.5;
+}
+
+.mode-bar {
+    display: flex;
+    background-color: rgb(240, 238, 238);
+    width: 90px;
+    height: 40px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.mode-item-active {
+    flex: 1;
+    background-color: rgb(244, 237, 237);
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border-left: ;
+    position: absolute;
+    width: 40px;
+    height: 32px;
+    top: 4px;
+    left: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.288);
+
+}
+
+.mode-item {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-left: 45px;
+
+}
+
+.foot-services {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foot-services p {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.foot-services a {
+    color: black;
+    opacity: 0.5;
+    text-decoration: none;
+}
+
+.foot-support {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foot-support p {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.foot-support a {
+    color: black;
+    opacity: 0.5;
+    text-decoration: none;
+}
+
+.foot-business {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foot-business p {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.foot-business a {
+    color: black;
+    opacity: 0.5;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .tour-details {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .payment-section{
+        display: contents;
+    }
+    .order-1 {
+        order: 1;
+    }
+
+    .order-2 {
+        order: 3;
+        margin-top: 10px;
+    }
+
+    .hotel-info {
+        order: 2;
+        margin-top: 20px;
+    }
+
+    .bar-content{
+        flex-direction: column;
+    }
+
+    .sub-box{
+        margin-top: 10px;
+    }
+
+    footer{
+        flex-direction: column-reverse;
+    }
+}
